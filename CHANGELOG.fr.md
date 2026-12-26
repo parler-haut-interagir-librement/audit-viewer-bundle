@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=b940d3c6596cea2a696a66098afdc2c82bb3fcb412050d0e5e6e58e2020b1119 -->
+<!-- phil-dev source-sha256=3d49ee650aeacab1dfe193fd176e479580d416b05ea7910588330931ba73b418 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,20 @@
 Tous les changements notables de `phil/audit-viewer-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.3-alpha - 2026-12-26
+
+### Sécurité
+
+- La page d'un segment dit quand les ancres ne se lisent pas, et montre le segment comme non vérifié :
+  `phil/audit-bundle` 0.4.2 refuse les ancres qu'il ne peut pas lire en entier au lieu de les omettre.
+  `segment.html.twig` reçoit alors, et dans ce seul cas, un `status` à l'état `unverified`. La raison, qui nomme un
+  fichier du serveur, est laissée à `phil:audit:verify`.
+- Exige `phil/audit-bundle` 0.4.2-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+- Une cellule CSV qui commence par l'un des signes `=`, `+`, `-` et `@` en pleine largeur, que certains tableurs
+  lisent comme ceux de l'ASCII, est écrite après une apostrophe elle aussi : elle pouvait s'exécuter comme une
+  formule.
 
 ## 0.2.2-alpha - 2026-12-22
 
