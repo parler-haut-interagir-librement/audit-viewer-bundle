@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=3d49ee650aeacab1dfe193fd176e479580d416b05ea7910588330931ba73b418 -->
+<!-- phil-dev source-sha256=87b8fa6274fbd5ae78f9e9734a58d0e65ac0bbe93c0eeb8a289521554e01646f -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,12 @@
 Tous les changements notables de `phil/audit-viewer-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.4-alpha - 2026-12-29
+
+### Modifié
+
+- Accepte `phil/ddd-bundle` 0.6, la version mineure qu'ouvre sa branche principale, ainsi que 0.5.
 
 ## 0.2.3-alpha - 2026-12-26
 
