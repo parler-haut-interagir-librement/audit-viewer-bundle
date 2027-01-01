@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=87b8fa6274fbd5ae78f9e9734a58d0e65ac0bbe93c0eeb8a289521554e01646f -->
+<!-- phil-dev source-sha256=ce5584abe8525c49399c8005243479202a7de7e71de0f2abc818919874ca6b7b -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/audit-viewer-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.5-alpha - 2027-01-01
+
+### Modifié
+
+- N'exige plus que `phil/ddd`, et non `phil/ddd-bundle`, dont il ne se servait pas. Une application qui emploie
+  elle-même `phil/ddd-bundle` l'exige dans son propre `composer.json`.
+- Accepte `phil/audit-bundle` 0.5, la version mineure qu'ouvre sa branche principale, en plus de la 0.4.
 
 ## 0.2.4-alpha - 2026-12-29
 

@@ -6,6 +6,14 @@ All notable changes to `phil/audit-viewer-bundle` will be documented in this fil
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.5-alpha - 2027-01-01
+
+### Changed
+
+- Requires `phil/ddd` only, no longer `phil/ddd-bundle`, which it did not use. An application that uses
+  `phil/ddd-bundle` itself requires it in its own `composer.json`.
+- Accepts `phil/audit-bundle` 0.5, the minor version its main branch opens, as well as 0.4.
+
 ## 0.2.4-alpha - 2026-12-29
 
 ### Changed
